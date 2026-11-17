@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="robots" content="noindex" />
+  <title>【文章標題】｜漸明記事｜漸明心理諮商所</title>
+  <meta name="description" content="【文章摘要，約50–100字，會顯示在搜尋結果與部分社群分享預覽中】" />
+
+  <!-- Open Graph：分享到 Facebook 等社群平台時使用的預覽設定。
+       正式發布這篇文章時，請把下面四個 content="" 的值都換成實際內容 -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="【文章標題】｜漸明記事｜漸明心理諮商所" />
+  <meta property="og:description" content="【文章摘要，約50–100字】" />
+  <meta property="og:image" content="https://jianmingcounseling.github.io/official-website/assets/journal/【圖片檔名】.jpg" />
+  <meta property="og:url" content="https://jianmingcounseling.github.io/official-website/journal-YYYYMMDD-英文簡稱.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="journal-page">
+  <!--
+    ============================================================
+    「漸明記事」新增一篇文章的步驟（複製本檔案建立新文章時，請依序完成）：
+
+    1. 另存新檔，檔名改為 journal-YYYYMMDD-英文簡稱.html
+       （例如 journal-20261003-opening.html）
+
+    2. 移除上面 <head> 裡的這一行：
+       <meta name="robots" content="noindex" />
+       （這行是用來告訴搜尋引擎「不要收錄這份範本」，
+       正式文章上線前必須刪除，否則文章不會被 Google 收錄）
+
+    3. 把上面的 <title>、meta description，
+       以及 Open Graph 四個欄位
+       （og:title、og:description、og:image、og:url）
+       都換成這篇文章實際的標題、摘要、代表圖片網址、文章網址
+
+    4. 把下面 <main> 裡的標題、日期/作者、正文、圖片與圖說，
+       換成這篇文章的實際內容
+
+    5. 到 journal.html 的文章列表區塊，新增一張連結到這篇文章的卡片
+       （格式範例寫在 journal.html 的 HTML 註解裡）
+
+    6. 到 sitemap.xml 新增這個新頁面的網址，並更新 <lastmod>
+
+    （同樣的步驟也完整寫在工作根目錄的 CLAUDE.md 裡）
+    ============================================================
+  -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo"><img src="assets/logo.png" alt="" class="logo-icon" /><span class="logo-text"><span class="logo-text-zh">漸明心理諮商所</span><span class="logo-text-en">JIANMING COUNSELING CENTER</span></span></a>
+      <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false"></button>
+      <nav class="nav-menu">
+        <a href="index.html">首頁</a>
+        <a href="about.html">認識漸明</a>
+        <a href="services.html">漸明服務</a>
+        <a href="team.html">漸明團隊</a>
+        <a href="space.html">漸明空間</a>
+        <a href="journal.html">漸明記事</a>
+        <a href="contact.html">聯絡漸明</a>
+        <a href="go.html">前往漸明</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>【文章標題】</h1>
+        <p class="bio-title">【作者姓名，如無作者可省略這一行】｜【發布日期，例如 2026年10月3日】</p>
+      </div>
+    </section>
+
+    <section id="journal-article" class="section">
+      <div class="container journal-article-body">
+        <p>【正文第一段】</p>
+        <p>【正文第二段，可依文章長度增加段落】</p>
+
+        <figure class="journal-figure">
+          <img src="assets/journal/【圖片檔名】.jpg" alt="【圖片內容的文字說明，供螢幕閱讀器使用】" />
+          <figcaption>【圖說文字】</figcaption>
+        </figure>
+
+        <p>【正文後續段落】</p>
+
+        <p class="back-to-overview"><a href="journal.html">← 回到漸明記事</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-contact">106臺北市大安區仁愛路三段25號7樓之1｜電話：<a href="tel:0227213567">(02)2721-3567</a>｜Email：<a href="mailto:jianmingcounseling@gmail.com">jianmingcounseling@gmail.com</a></p>
+      <p>&copy; <span id="year"></span> 漸明心理諮商所. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>漸明記事 | 漸明心理諮商所</title>
+  <meta name="description" content="漸明記事：分享與心理健康、心理諮商相關的文章與想法。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="journal-page">
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo"><img src="assets/logo.png" alt="" class="logo-icon" /><span class="logo-text"><span class="logo-text-zh">漸明心理諮商所</span><span class="logo-text-en">JIANMING COUNSELING CENTER</span></span></a>
+      <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false"></button>
+      <nav class="nav-menu">
+        <a href="index.html">首頁</a>
+        <a href="about.html">認識漸明</a>
+        <a href="services.html">漸明服務</a>
+        <a href="team.html">漸明團隊</a>
+        <a href="space.html">漸明空間</a>
+        <a href="journal.html" class="active">漸明記事</a>
+        <a href="contact.html">聯絡漸明</a>
+        <a href="go.html">前往漸明</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>漸明記事</h1>
+      </div>
+    </section>
+
+    <section id="journal-intro" class="section">
+      <div class="container">
+        <h2>關於漸明記事</h2>
+        <p>漸明記事是我們分享心理健康相關文章、想法與活動訊息的地方，希望能陪伴你在日常生活中，多一些理解與陪伴。</p>
+      </div>
+    </section>
+
+    <section id="journal-list" class="section section-alt">
+      <div class="container">
+        <!--
+          ============================================================
+          新增一篇「漸明記事」文章的步驟：
+          1. 複製 journal-template.html，另存新檔，檔名改為
+             journal-YYYYMMDD-英文簡稱.html（例如 journal-20261003-opening.html）
+          2. 打開新檔案，移除 <head> 裡的
+             <meta name="robots" content="noindex" /> 這一行
+          3. 填寫新檔案的 <title>、meta description，
+             以及 Open Graph 四個欄位（og:title、og:description、og:image、og:url）
+          4. 回到這裡，在下面的 <div class="card-grid"> 裡新增一張文章卡片
+             （可以複製本機 git 歷史或下方註解裡的範例格式），連結到剛剛
+             建立的新檔案；第一次新增文章時，請把下面「目前沒有文章」
+             的提示文字段落整段刪除，改成 <div class="card-grid">
+          5. 到 sitemap.xml 新增這個新頁面的網址，並更新 <lastmod>
+          （同樣的步驟也完整寫在 CLAUDE.md 裡）
+          ============================================================
+        -->
+        <p>漸明記事目前還在準備中，之後會在這裡分享與心理健康相關的文章與想法，敬請期待。</p>
+
+        <!-- 有文章之後，請改用下面這種卡片格式（可依文章數量增加）：
+        <div class="card-grid">
+          <a class="card entry-card journal-card" href="journal-YYYYMMDD-xxx.html">
+            <img src="assets/journal/xxx.jpg" alt="文章代表圖片說明" class="journal-card-photo" />
+            <p class="journal-card-date">2026年10月3日</p>
+            <h3>文章標題</h3>
+            <p class="journal-card-excerpt">文章摘要，約兩到三行文字，簡短說明這篇文章在談什麼。</p>
+          </a>
+        </div>
+        -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-contact">106臺北市大安區仁愛路三段25號7樓之1｜電話：<a href="tel:0227213567">(02)2721-3567</a>｜Email：<a href="mailto:jianmingcounseling@gmail.com">jianmingcounseling@gmail.com</a></p>
+      <p>&copy; <span id="year"></span> 漸明心理諮商所. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
