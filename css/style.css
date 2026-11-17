@@ -1286,6 +1286,69 @@ p.access-address {
   text-decoration: underline;
 }
 
+/* 漸明記事:文章卡片(列表頁用) */
+.journal-card {
+  text-align: left;
+}
+
+.journal-card-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin: 0 0 1.25rem;
+}
+
+.card.journal-card p.journal-card-date {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  margin: 0 0 0.4rem;
+  text-align: left;
+}
+
+.card.journal-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  text-align: left;
+}
+
+.card.journal-card p.journal-card-excerpt {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  margin: 0;
+  text-align: left;
+}
+
+/* 漸明記事:文章內文頁 */
+.journal-article-body {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.journal-article-body p {
+  text-align: left;
+}
+
+.journal-figure {
+  max-width: 720px;
+  margin: 2rem auto;
+}
+
+.journal-figure img {
+  display: block;
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: 0 12px 32px rgba(47, 42, 38, 0.12);
+}
+
+.journal-figure figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  text-align: center;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .nav-toggle {
