@@ -1384,20 +1384,24 @@ p.access-address {
 }
 
 .journal-figure-group .journal-figure-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
 }
 
 .journal-figure-group .journal-figure-row img {
-  flex: 1 1 30%;
-  min-width: 150px;
   display: block;
   width: 100%;
   aspect-ratio: 3 / 4;
   object-fit: cover;
   border-radius: var(--radius);
   box-shadow: 0 12px 32px rgba(47, 42, 38, 0.12);
+}
+
+@media (max-width: 480px) {
+  .journal-figure-group .journal-figure-row {
+    gap: 0.35rem;
+  }
 }
 
 .journal-figure-group figcaption {
@@ -1427,5 +1431,14 @@ p.access-address {
 
   .nav-menu.open {
     display: flex;
+  }
+
+  /* 漸明記事:手機上直式照片容易被拉得很高,改用限制高度、依比例縮小 */
+  .journal-figure img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 50vh;
+    margin: 0 auto;
   }
 }
