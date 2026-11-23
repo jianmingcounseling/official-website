@@ -664,7 +664,8 @@ a {
 
 /* 認識漸明頁:段落文字靠左對齊(試驗效果) */
 .about-page .section p,
-.space-page .section p {
+.space-page .section p,
+.journal-page #journal-intro p {
   text-align: left;
 }
 
@@ -673,7 +674,8 @@ a {
 .homepage .section h2,
 .services-page .section h2,
 .bio-page .section h2,
-.space-page .section h2 {
+.space-page .section h2,
+.journal-page #journal-intro h2 {
   font-size: 2.1rem;
   font-weight: 600;
   color: var(--color-primary-dark);
@@ -687,7 +689,8 @@ a {
 .team-page .section-open,
 .space-page .section-open,
 .contact-page .section-open,
-.go-page .section-open {
+.go-page .section-open,
+.journal-page #journal-intro {
   padding: 2rem 0 6rem;
 }
 
@@ -704,7 +707,8 @@ a {
   .homepage .section h2,
   .services-page .section h2,
   .bio-page .section h2,
-  .space-page .section h2 {
+  .space-page .section h2,
+  .journal-page #journal-intro h2 {
     font-size: 1.6rem;
   }
 
@@ -713,7 +717,8 @@ a {
   .team-page .section-open,
   .space-page .section-open,
   .contact-page .section-open,
-  .go-page .section-open {
+  .go-page .section-open,
+  .journal-page #journal-intro {
     padding: 1.5rem 0 3.5rem;
   }
 
@@ -733,7 +738,8 @@ a {
 .team-page .page-hero,
 .space-page .page-hero,
 .contact-page .page-hero,
-.go-page .page-hero {
+.go-page .page-hero,
+.journal-page .page-hero {
   padding-bottom: 1.5rem;
 }
 
@@ -742,7 +748,8 @@ a {
 .team-page .photo-section,
 .space-page .photo-section,
 .contact-page .photo-section,
-.go-page .photo-section {
+.go-page .photo-section,
+.journal-page .photo-section {
   padding-top: 1rem;
 }
 
@@ -1289,6 +1296,8 @@ p.access-address {
 /* 漸明記事:文章卡片(列表頁用) */
 .journal-card {
   text-align: left;
+  max-width: 360px;
+  margin: 0 auto;
 }
 
 .journal-card-photo {
@@ -1331,8 +1340,28 @@ p.access-address {
 }
 
 .journal-figure {
-  max-width: 720px;
+  max-width: 480px;
   margin: 2rem auto;
+}
+
+.journal-figure.journal-figure-narrow {
+  max-width: 320px;
+}
+
+.journal-about-box {
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  margin: 2rem 0;
+}
+
+.journal-about-box h2 {
+  margin-top: 0;
+}
+
+.journal-about-box p:last-child {
+  margin-bottom: 0;
 }
 
 .journal-figure img {
