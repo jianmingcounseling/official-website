@@ -1349,6 +1349,35 @@ p.access-address {
   text-align: center;
 }
 
+.journal-figure-group {
+  max-width: 720px;
+  margin: 2rem auto;
+}
+
+.journal-figure-group .journal-figure-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.journal-figure-group .journal-figure-row img {
+  flex: 1 1 30%;
+  min-width: 150px;
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: 0 12px 32px rgba(47, 42, 38, 0.12);
+}
+
+.journal-figure-group figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  text-align: center;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
   .nav-toggle {
