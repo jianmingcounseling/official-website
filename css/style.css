@@ -190,7 +190,7 @@ a {
 }
 
 /* 首頁:文案段落靠左對齊(開場引言維持置中,卡片內文字不受影響) */
-.homepage .container > p {
+.homepage main .container > p {
   text-align: left;
 }
 
@@ -1012,11 +1012,11 @@ h3:has(+ .badge-below) {
 }
 
 /* 漸明服務頁:文案段落靠左對齊(開場標語維持置中) */
-.services-page .container > p:not(.service-sub) {
+.services-page main .container > p:not(.service-sub) {
   text-align: left;
 }
 
-.bio-page .container > p {
+.bio-page main .container > p {
   text-align: left;
 }
 
