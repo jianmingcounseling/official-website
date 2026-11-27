@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>漸明觀點 | 漸明心理諮商所</title>
+  <meta name="description" content="漸明的心理師從心理學的角度，分享關於情緒、關係、壓力與生活的理解。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="journal-page">
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo"><img src="assets/logo.png" alt="" class="logo-icon" /><span class="logo-text"><span class="logo-text-zh">漸明心理諮商所</span><span class="logo-text-en">JIANMING COUNSELING CENTER</span></span></a>
+      <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false"></button>
+      <nav class="nav-menu">
+        <a href="index.html">首頁</a>
+        <a href="journal.html">漸明動態</a>
+        <a href="about.html">認識漸明</a>
+        <a href="services.html">漸明服務</a>
+        <a href="team.html">漸明團隊</a>
+        <a href="space.html">漸明空間</a>
+        <a href="insights.html" class="active">漸明觀點</a>
+        <a href="contact.html">聯絡/前往漸明</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>漸明觀點</h1>
+      </div>
+    </section>
+
+    <section id="journal-photo" class="section photo-section">
+      <div class="container">
+        <img src="assets/insights-decor.jpg" alt="漸明空間裝置藝術" class="space-photo" />
+      </div>
+    </section>
+
+    <section id="journal-intro" class="section section-open">
+      <div class="container">
+        <h2>在文字裡漸漸靠近自己，也漸漸理解他人</h2>
+        <p>在這裡，漸明的心理師會從心理學的角度，分享關於情緒、關係、壓力與生活的理解。希望這些文字，能陪你多認識自己一點，也多理解身邊的人一點。</p>
+      </div>
+    </section>
+
+    <section id="insights-list" class="section section-alt">
+      <div class="container">
+        <!--
+          ============================================================
+          新增一篇「漸明觀點」文章的步驟：
+          1. 複製一份文章範本（可沿用 journal-template.html 的版型），
+             另存新檔，檔名建議為 insights-YYYYMMDD-英文簡稱.html
+          2. 填寫新檔案的 <title>、meta description，
+             以及 Open Graph 四個欄位（og:title、og:description、og:image、og:url）
+          3. 撰寫文章正文。請注意：漸明觀點文章不得加入「預約諮商」按鈕、
+             「預約○○心理師」等招攬諮商的文字或連結（心理師法對心理諮商所
+             的廣告內容有限制）。網站共用頁尾原有的聯絡資訊可照常保留。
+          4. 回到這裡，在下面的 <div class="card-grid"> 裡新增一張文章卡片
+             （格式如下），連結到剛剛建立的新檔案；第一次新增文章時，
+             請把下面「文章整理中」的提示文字段落整段刪除，改成
+             <div class="card-grid">
+
+          文章卡片樣板：
+          <a class="card entry-card journal-card" href="【文章檔名】.html">
+            <img src="assets/journal/【圖片檔名】.jpg" alt="【圖片說明】" class="journal-card-photo" />
+            <p class="journal-card-date">【發布日期，例如 2026年12月1日】</p>
+            <h3>【文章標題】</h3>
+            <p class="journal-card-excerpt">【一句摘要】</p>
+          </a>
+
+          5. 到 sitemap.xml 新增這個新頁面的網址，並更新 <lastmod>
+          （同樣的步驟也完整寫在 CLAUDE.md 裡）
+          ============================================================
+        -->
+        <p class="note">文章整理中，內容待補充，敬請期待。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-contact">106臺北市大安區仁愛路三段25號7樓之1｜電話：<a href="tel:0227213567">(02)2721-3567</a>｜LINE：<a href="https://line.me/R/ti/p/@044zlvip" target="_blank" rel="noopener">@044zlvip</a>｜Email：<a href="mailto:jianmingcounseling@gmail.com">jianmingcounseling@gmail.com</a></p>
+      <p>&copy; <span id="year"></span> 漸明心理諮商所. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

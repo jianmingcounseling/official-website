@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light dark" />
-  <title>漸明記事 | 漸明心理諮商所</title>
-  <meta name="description" content="漸明記事是我們分享漸明重要里程碑、記錄成長軌跡的地方。誠摯邀請你陪伴漸明，一起成長、一起茁壯。" />
+  <title>漸明動態 | 漸明心理諮商所</title>
+  <meta name="description" content="漸明動態記錄漸明正在發生、以及走過的事。上方是近期活動與最新消息，下方是漸明一路成長的足跡。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -18,21 +18,21 @@
       <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false"></button>
       <nav class="nav-menu">
         <a href="index.html">首頁</a>
+        <a href="journal.html" class="active">漸明動態</a>
         <a href="about.html">認識漸明</a>
         <a href="services.html">漸明服務</a>
         <a href="team.html">漸明團隊</a>
         <a href="space.html">漸明空間</a>
-        <a href="journal.html" class="active">漸明記事</a>
-        <a href="contact.html">聯絡漸明</a>
-        <a href="go.html">前往漸明</a>
+        <a href="insights.html">漸明觀點</a>
+        <a href="contact.html">聯絡/前往漸明</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <section class="page-hero">
+    <section id="top" class="page-hero">
       <div class="container">
-        <h1>漸明記事</h1>
+        <h1>漸明動態</h1>
       </div>
     </section>
 
@@ -44,13 +44,54 @@
 
     <section id="journal-intro" class="section section-open">
       <div class="container">
-        <h2>關於漸明記事</h2>
-        <p>漸明記事是我們分享漸明重要里程碑、記錄成長軌跡的地方。誠摯邀請你陪伴漸明，一起成長、一起茁壯。</p>
+        <h2>看見現在，也記得走過的路</h2>
+        <p>這裡記錄漸明正在發生、以及走過的事。上方是近期活動與最新消息，下方是漸明一路成長的足跡。歡迎你常回來看看。</p>
       </div>
     </section>
 
-    <section id="journal-list" class="section section-alt">
+    <section id="overview" class="section section-alt">
       <div class="container">
+        <div class="card-grid">
+          <a class="card entry-card" href="#news">
+            <h3>漸明新訊</h3>
+            <p>近期活動與最新消息</p>
+          </a>
+          <a class="card entry-card" href="#journal">
+            <h3>漸明記事</h3>
+            <p>漸明一路走來的足跡</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="section">
+      <div class="container">
+        <h2>漸明新訊</h2>
+        <!--
+          ============================================================
+          消息卡片樣板（新增一則漸明新訊時，複製下面的 <a> 區塊填入實際內容，
+          並刪除本區塊中「內容待補充，敬請期待。」這段提示文字）：
+
+          <div class="card-grid">
+            <a class="card entry-card news-card" href="【活動文章頁檔名】.html" data-event-end="【活動結束時間，例如 2026-12-13T15:00:00+08:00】">
+              <p class="news-card-date">【活動日期時間，例如 2026年12月13日（六）14:00】</p>
+              <h3>【活動標題】</h3>
+              <p class="news-card-excerpt">【一句摘要】</p>
+              <span class="news-card-more">閱讀更多 →</span>
+            </a>
+          </div>
+
+          請依活動日期排序，即將舉行的消息排在最前面；消息不刪除、不移位，
+          已過結束時間的消息會由共用 JS（js/main.js）自動加上「已結束」標籤並調淡樣式。
+          ============================================================
+        -->
+        <p class="note">內容待補充，敬請期待。</p>
+      </div>
+    </section>
+
+    <section id="journal" class="section section-alt">
+      <div class="container">
+        <h2>漸明記事</h2>
         <!--
           ============================================================
           新增一篇「漸明記事」文章的步驟：
@@ -61,9 +102,7 @@
           3. 填寫新檔案的 <title>、meta description，
              以及 Open Graph 四個欄位（og:title、og:description、og:image、og:url）
           4. 回到這裡，在下面的 <div class="card-grid"> 裡新增一張文章卡片
-             （可以複製本機 git 歷史或下方註解裡的範例格式），連結到剛剛
-             建立的新檔案；第一次新增文章時，請把下面「目前沒有文章」
-             的提示文字段落整段刪除，改成 <div class="card-grid">
+             （可以複製下方現有卡片的格式），連結到剛剛建立的新檔案
           5. 到 sitemap.xml 新增這個新頁面的網址，並更新 <lastmod>
           （同樣的步驟也完整寫在 CLAUDE.md 裡）
           ============================================================
@@ -76,6 +115,7 @@
             <p class="journal-card-excerpt">漸明心理諮商所開幕茶會，近五十位貴賓蒞臨祝福。一起回顧那天的致詞、茶點與花禮，謝謝每一位蒞臨的朋友。</p>
           </a>
         </div>
+        <p class="back-to-overview"><a href="#top">↑ 回到最上方</a></p>
       </div>
     </section>
   </main>

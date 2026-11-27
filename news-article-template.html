@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="robots" content="noindex" />
+  <title>【活動標題】｜漸明動態｜漸明心理諮商所</title>
+  <meta name="description" content="【活動摘要，約50–100字，會顯示在搜尋結果與部分社群分享預覽中】" />
+
+  <!-- Open Graph：分享到 Facebook 等社群平台時使用的預覽設定。
+       正式發布這篇活動文章時，請把下面四個 content="" 的值都換成實際內容 -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="【活動標題】｜漸明動態｜漸明心理諮商所" />
+  <meta property="og:description" content="【活動摘要，約50–100字】" />
+  <meta property="og:image" content="https://jianmingcounseling.github.io/official-website/assets/journal/【海報圖片檔名】.jpg" />
+  <meta property="og:url" content="https://jianmingcounseling.github.io/official-website/【文章檔名】.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="journal-page">
+  <!--
+    ============================================================
+    「漸明新訊／活動文章頁」新增一篇的步驟（複製本檔案建立新頁面時，請依序完成）：
+
+    1. 另存新檔，檔名建議為 news-YYYYMMDD-英文簡稱.html
+
+    2. 移除上面 <head> 裡的這一行：
+       <meta name="robots" content="noindex" />
+       （這行是用來告訴搜尋引擎「不要收錄這份範本」，
+       正式文章上線前必須刪除，否則文章不會被 Google 收錄）
+
+    3. 把上面的 <title>、meta description，
+       以及 Open Graph 四個欄位
+       （og:title、og:description、og:image、og:url）
+       都換成這篇活動實際的標題、摘要、海報圖片網址、文章網址
+
+    4. 把下面 <main> 裡的標題、副標、正文、活動資訊欄位、
+       海報圖片，換成這篇活動的實際內容。
+
+       page-hero 的 data-event-end 屬性請填入活動實際結束時間
+       （例如 data-event-end="2026-12-13T15:00:00+08:00"），
+       共用 JS（js/main.js 的 markEndedEvents()）會在活動結束後
+       自動於標題旁加上「已結束」標籤。
+
+    5. 到 journal.html 的「漸明新訊」區塊（id="news"），
+       依消息卡片樣板新增一張連結到這篇文章的卡片，
+       並填上同樣的 data-event-end 時間
+
+    6. 到 sitemap.xml 新增這個新頁面的網址，並更新 <lastmod>
+
+    文案原則：活動文章請勿加入「預約諮商」按鈕、「預約○○心理師」
+    等招攬諮商的文字或連結（心理師法對心理諮商所的廣告內容有限制）。
+    網站共用頁尾原有的聯絡資訊可照常保留。
+    ============================================================
+  -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo"><img src="assets/logo.png" alt="" class="logo-icon" /><span class="logo-text"><span class="logo-text-zh">漸明心理諮商所</span><span class="logo-text-en">JIANMING COUNSELING CENTER</span></span></a>
+      <button class="nav-toggle" aria-label="開啟選單" aria-expanded="false"></button>
+      <nav class="nav-menu">
+        <a href="index.html">首頁</a>
+        <a href="journal.html" class="active">漸明動態</a>
+        <a href="about.html">認識漸明</a>
+        <a href="services.html">漸明服務</a>
+        <a href="team.html">漸明團隊</a>
+        <a href="space.html">漸明空間</a>
+        <a href="insights.html">漸明觀點</a>
+        <a href="contact.html">聯絡/前往漸明</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero" data-event-end="【活動結束時間，例如 2026-12-13T15:00:00+08:00】">
+      <div class="container">
+        <h1>【活動標題】</h1>
+        <p class="bio-title">【副標題，例如一句簡介】</p>
+      </div>
+    </section>
+
+    <section id="journal-article" class="section">
+      <div class="container journal-article-body">
+        <p>【正文第一段】</p>
+        <p>【正文第二段，可依文章長度增加段落】</p>
+
+        <figure class="journal-figure">
+          <img src="assets/journal/【海報圖片檔名】.jpg" alt="【海報圖片的文字說明，供螢幕閱讀器使用】" />
+          <figcaption>【海報圖說文字，例如活動海報】</figcaption>
+        </figure>
+
+        <div class="journal-about-box">
+          <h2>活動資訊</h2>
+          <p>名稱／活動名稱：【活動名稱】</p>
+          <p>主講人：【主講人姓名與頭銜】</p>
+          <p>日期時間：【日期與時間】</p>
+          <p>地點：【地點】</p>
+          <p>費用：【費用，若免費請填「免費參加」】</p>
+          <p>報名方式：【報名連結或方式】</p>
+          <p>聯絡電話：【聯絡電話】</p>
+          <p>主辦單位：【主辦單位】</p>
+        </div>
+
+        <p>【文末說明，例如感謝或提醒事項】</p>
+
+        <p class="back-to-overview"><a href="journal.html">← 回到漸明動態</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-contact">106臺北市大安區仁愛路三段25號7樓之1｜電話：<a href="tel:0227213567">(02)2721-3567</a>｜LINE：<a href="https://line.me/R/ti/p/@044zlvip" target="_blank" rel="noopener">@044zlvip</a>｜Email：<a href="mailto:jianmingcounseling@gmail.com">jianmingcounseling@gmail.com</a></p>
+      <p>&copy; <span id="year"></span> 漸明心理諮商所. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
