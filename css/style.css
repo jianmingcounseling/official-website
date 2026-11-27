@@ -251,6 +251,13 @@ a {
   margin: 1rem auto 0;
 }
 
+/* 通用:按鈕獨立一行並左右置中，不受上下文段落靠左排版影響 */
+.btn-center-block {
+  display: block;
+  width: fit-content;
+  margin: 2rem auto;
+}
+
 /* 漸明團隊頁:預約提醒文字置中，與按鈕間距縮小為約一行文字 */
 #undecided p.note {
   text-align: center;
@@ -1345,6 +1352,10 @@ p.access-address {
   margin: 0 auto;
 }
 
+.news-card .journal-card-photo {
+  object-position: top;
+}
+
 .card.news-card p.news-card-date {
   color: var(--color-muted);
   font-size: 0.85rem;
@@ -1427,7 +1438,16 @@ p.access-address {
 }
 
 .journal-figure.journal-figure-wide {
-  max-width: 100%;
+  max-width: 560px;
+  margin-top: 0.15rem;
+}
+
+.section-tight-top {
+  padding-top: 1.5rem;
+}
+
+.page-hero-tight-bottom {
+  padding-bottom: 1rem;
 }
 
 .journal-about-box {
@@ -1444,6 +1464,20 @@ p.access-address {
 
 .journal-about-box p:last-child {
   margin-bottom: 0;
+}
+
+.journal-about-box .need-list {
+  max-width: none;
+  margin: 0;
+}
+
+.journal-about-box .need-list li:last-child {
+  margin-bottom: 0;
+}
+
+.disclaimer-note {
+  margin-top: 2rem;
+  font-size: 0.85rem;
 }
 
 .journal-figure img {
