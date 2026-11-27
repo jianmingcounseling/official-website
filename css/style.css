@@ -397,7 +397,7 @@ a {
 #intro h2,
 #appointment h2,
 #admin h2,
-#map h2 {
+#directions h2 {
   font-size: 2.1rem;
   font-weight: 600;
   color: var(--color-primary-dark);
@@ -471,7 +471,7 @@ a {
   #intro h2,
   #appointment h2,
   #admin h2,
-  #map h2 {
+  #directions h2 {
     font-size: 1.6rem;
   }
 }
@@ -1087,6 +1087,17 @@ h1:has(+ .bio-name-en-line) {
   margin: 2rem 0 0;
 }
 
+/* 漸明動態頁:「漸明記事」區塊末尾的「回到最上方」連結，與上方文章卡片拉開間距，
+   並縮小區塊本身的下方留白，讓連結比較靠近米茶色底色的下邊緣 */
+.journal-page #journal {
+  padding-bottom: 2rem;
+}
+
+.journal-page #journal .back-to-overview {
+  margin-top: 3.5rem;
+  text-align: left;
+}
+
 .back-to-overview a {
   color: var(--color-muted);
   font-size: 0.85rem;
@@ -1098,9 +1109,19 @@ h1:has(+ .bio-name-en-line) {
   text-decoration: underline;
 }
 
-/* 前往漸明頁:地址與 Google 地圖按鈕間距為約一行文字 */
-#map .btn {
+/* 聯絡漸明頁交通區塊:地址與 Google 地圖按鈕間距為約一行文字 */
+#directions .btn {
   margin-top: 1.5rem;
+}
+
+/* 聯絡漸明頁:「交通與抵達」與「捷運／公車／停車資訊」底色相同、視覺上合併為一塊，
+   縮小兩者相接處的間距(原本各自 5rem 的上下留白疊加起來太寬) */
+#directions {
+  padding-bottom: 1.5rem;
+}
+
+#access {
+  padding-top: 1.5rem;
 }
 
 /* 首頁:結尾按鈕與前方文字間距為約一行文字 */
@@ -1194,7 +1215,7 @@ h1:has(+ .bio-name-en-line) {
 .visit-note {
   max-width: 480px;
   margin: 2rem auto 0;
-  background: var(--color-bg-alt);
+  background: #fff;
   border: 1px solid var(--color-border);
   border-radius: var(--radius);
   padding: 1.5rem 2rem;
@@ -1291,6 +1312,59 @@ p.access-address {
 .footer-contact a {
   color: var(--color-primary-dark);
   text-decoration: underline;
+}
+
+/* 「已結束」標示:活動消息卡片與活動文章頁共用 */
+.badge-ended {
+  display: inline-block;
+  vertical-align: middle;
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 1;
+  color: var(--color-muted);
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.25rem 0.85rem;
+}
+
+.event-ended {
+  opacity: 0.6;
+}
+
+/* 漸明動態／首頁:消息卡片(與漸明記事文章卡片共用版型，欄位略有不同) */
+.news-card {
+  text-align: left;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.card.news-card p.news-card-date {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  margin: 0 0 0.4rem;
+  text-align: left;
+}
+
+.card.news-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+  text-align: left;
+}
+
+.card.news-card p.news-card-excerpt {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  margin: 0 0 0.75rem;
+  text-align: left;
+}
+
+.news-card-more {
+  color: var(--color-primary-dark);
+  font-weight: 600;
+  font-size: 0.9rem;
 }
 
 /* 漸明記事:文章卡片(列表頁用) */
