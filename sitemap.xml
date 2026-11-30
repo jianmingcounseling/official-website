@@ -1,34 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://jianmingcounseling.github.io/official-website/index.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <loc>https://jianmingcounseling.github.io/official-website/</loc>
+    <lastmod>2026-11-27</lastmod>
     <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://jianmingcounseling.github.io/official-website/about.html</loc>
-    <lastmod>2026-10-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jianmingcounseling.github.io/official-website/services.html</loc>
-    <lastmod>2026-10-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jianmingcounseling.github.io/official-website/team.html</loc>
-    <lastmod>2026-10-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jianmingcounseling.github.io/official-website/space.html</loc>
-    <lastmod>2026-10-24</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://jianmingcounseling.github.io/official-website/contact.html</loc>
-    <lastmod>2026-11-26</lastmod>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jianmingcounseling.github.io/official-website/journal.html</loc>
@@ -36,13 +11,38 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://jianmingcounseling.github.io/official-website/about.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jianmingcounseling.github.io/official-website/services.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jianmingcounseling.github.io/official-website/team.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jianmingcounseling.github.io/official-website/space.html</loc>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://jianmingcounseling.github.io/official-website/insights.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://jianmingcounseling.github.io/official-website/contact.html</loc>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://jianmingcounseling.github.io/official-website/journal-20261003-opening.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
@@ -52,32 +52,32 @@
   </url>
   <url>
     <loc>https://jianmingcounseling.github.io/official-website/team-xu-minghui.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jianmingcounseling.github.io/official-website/team-xu-weiting.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jianmingcounseling.github.io/official-website/team-yang-xinyu.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jianmingcounseling.github.io/official-website/team-jian-zhenyu.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jianmingcounseling.github.io/official-website/team-huang-luhui.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jianmingcounseling.github.io/official-website/team-lu-kunying.html</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-27</lastmod>
     <priority>0.6</priority>
   </url>
 </urlset>
