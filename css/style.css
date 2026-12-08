@@ -1432,6 +1432,37 @@ p.access-address {
   font-size: 0.9rem;
 }
 
+/* 漸明觀點:文章卡片改為橫式呈現，圖在左（直式比例）、文字在右 */
+.journal-card.card-horizontal {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  max-width: 640px;
+  text-align: left;
+}
+
+.journal-card.card-horizontal .journal-card-photo {
+  flex: 0 0 140px;
+  width: 140px;
+  aspect-ratio: 2 / 3;
+  margin: 0;
+}
+
+.journal-card.card-horizontal .journal-card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 480px) {
+  .journal-card.card-horizontal {
+    flex-direction: column;
+  }
+
+  .journal-card.card-horizontal .journal-card-photo {
+    width: 140px;
+  }
+}
+
 /* 漸明記事:文章內文頁 */
 .journal-article-body {
   max-width: 720px;
