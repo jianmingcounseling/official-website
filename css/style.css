@@ -1032,7 +1032,7 @@ h3:has(+ .badge-below) {
 }
 
 .bio-page .page-hero .container,
-.bio-page .page-hero p {
+.bio-page .page-hero .container > p {
   text-align: center;
 }
 
