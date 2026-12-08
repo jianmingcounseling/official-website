@@ -1418,6 +1418,51 @@ p.access-address {
   text-align: left;
 }
 
+/* 漸明觀點:文章卡片的作者署名，以及「閱讀全文」連結 */
+.card.journal-card p.journal-card-author {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  margin: 0 0 0.5rem;
+  text-align: left;
+}
+
+.journal-card-more {
+  color: var(--color-primary-dark);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+/* 漸明觀點:文章卡片改為橫式呈現，圖在左（直式比例）、文字在右 */
+.journal-card.card-horizontal {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  max-width: 640px;
+  text-align: left;
+}
+
+.journal-card.card-horizontal .journal-card-photo {
+  flex: 0 0 140px;
+  width: 140px;
+  aspect-ratio: 2 / 3;
+  margin: 0;
+}
+
+.journal-card.card-horizontal .journal-card-content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 480px) {
+  .journal-card.card-horizontal {
+    flex-direction: column;
+  }
+
+  .journal-card.card-horizontal .journal-card-photo {
+    width: 140px;
+  }
+}
+
 /* 漸明記事:文章內文頁 */
 .journal-article-body {
   max-width: 720px;
@@ -1425,6 +1470,11 @@ p.access-address {
 }
 
 .journal-article-body p {
+  text-align: left;
+}
+
+.journal-article-body h2 {
+  color: var(--color-primary-dark);
   text-align: left;
 }
 
@@ -1437,9 +1487,28 @@ p.access-address {
   max-width: 320px;
 }
 
+.journal-figure.journal-figure-small {
+  max-width: 220px;
+}
+
+.journal-article-body > .journal-figure:first-child {
+  margin-top: 0;
+}
+
 .journal-figure.journal-figure-wide {
   max-width: 560px;
   margin-top: 0.15rem;
+}
+
+.journal-article-more {
+  margin: 2.5rem 0 0.5rem;
+  text-align: left;
+}
+
+.journal-article-more a {
+  color: var(--color-primary-dark);
+  font-weight: 600;
+  font-size: 0.95rem;
 }
 
 .section-tight-top {

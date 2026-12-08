@@ -66,19 +66,34 @@
              請把下面「文章整理中」的提示文字段落整段刪除，改成
              <div class="card-grid">
 
-          文章卡片樣板：
-          <a class="card entry-card journal-card" href="【文章檔名】.html">
+          文章卡片樣板（橫式：圖在左方且為直式照片，文字在右方）：
+          <a class="card entry-card journal-card card-horizontal" href="【文章檔名】.html">
             <img src="assets/journal/【圖片檔名】.jpg" alt="【圖片說明】" class="journal-card-photo" />
-            <p class="journal-card-date">【發布日期，例如 2026年12月1日】</p>
-            <h3>【文章標題】</h3>
-            <p class="journal-card-excerpt">【一句摘要】</p>
+            <div class="journal-card-content">
+              <p class="journal-card-date">【分類｜發布日期，例如 人際關係｜2026年12月1日】</p>
+              <h3>【文章標題】</h3>
+              <p class="journal-card-author">文／【作者姓名】 心理師</p>
+              <p class="journal-card-excerpt">【一句摘要】</p>
+              <span class="journal-card-more">閱讀全文 →</span>
+            </div>
           </a>
 
           5. 到 sitemap.xml 新增這個新頁面的網址，並更新 <lastmod>
           （同樣的步驟也完整寫在 CLAUDE.md 裡）
           ============================================================
         -->
-        <p class="note">文章整理中，內容待補充，敬請期待。</p>
+        <div class="card-grid">
+          <a class="card entry-card journal-card card-horizontal" href="insights-20261208-repeating-relationship-patterns.html">
+            <img src="assets/insights/relationship-patterns-garden.jpg" alt="風中搖曳的蘆葦花叢與樹林" class="journal-card-photo" />
+            <div class="journal-card-content">
+              <p class="journal-card-date">人際關係｜2026年12月8日</p>
+              <h3>為什麼我在人際關係中，總是遇到相似的困難？</h3>
+              <p class="journal-card-author">文／許明輝 心理師</p>
+              <p class="journal-card-excerpt">本文從心理動力取向的觀點，探索人際關係中反覆出現的困難，以及心理諮商如何幫助我們理解與改變這些關係模式。</p>
+              <span class="journal-card-more">閱讀全文 →</span>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
   </main>
