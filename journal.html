@@ -73,12 +73,14 @@
           並刪除本區塊中「內容待補充，敬請期待。」這段提示文字）：
 
           <div class="card-grid">
-            <a class="card entry-card news-card" href="【活動文章頁檔名】.html" data-event-end="【活動結束時間，例如 2026-12-13T15:00:00+08:00】">
+            <a class="card entry-card news-card card-horizontal" href="【活動文章頁檔名】.html" data-event-end="【活動結束時間，例如 2026-12-13T15:00:00+08:00】">
               <img src="assets/【縮圖檔名】.jpg" alt="【縮圖的簡短文字說明】" class="journal-card-photo" />
-              <p class="news-card-date">【活動日期時間，例如 2026年12月13日（六）14:00】</p>
-              <h3>【活動標題】</h3>
-              <p class="news-card-excerpt">【一句摘要】</p>
-              <span class="news-card-more">閱讀更多 →</span>
+              <div class="journal-card-content">
+                <p class="news-card-date">【活動日期時間，例如 2026年12月13日（六）14:00】</p>
+                <h3>【活動標題】</h3>
+                <p class="news-card-excerpt">【一句摘要】</p>
+                <span class="news-card-more">閱讀更多 →</span>
+              </div>
             </a>
           </div>
 
@@ -87,12 +89,14 @@
           ============================================================
         -->
         <div class="card-grid">
-          <a class="card entry-card news-card" href="news-20261213-sleep-lecture.html" data-event-end="2026-12-13T15:00:00+08:00">
+          <a class="card entry-card news-card card-horizontal" href="news-20261213-sleep-lecture.html" data-event-end="2026-12-13T15:00:00+08:00">
             <img src="assets/sleep-lecture-2026-poster.jpg" alt="睡眠公益講座海報" class="journal-card-photo" />
-            <p class="news-card-date">2026年12月13日（日）14:00–15:00</p>
-            <h3>越想睡，為什麼越睡不著？｜12/13 睡眠公益講座</h3>
-            <p class="news-card-excerpt">躺上床，思緒卻停不下來？漸明邀請<strong> 楊欣諭 臨床心理師</strong>，陪你認識睡眠、調整思緒，慢慢找回比較安心的睡眠。免費參加，限額 20 位。</p>
-            <span class="news-card-more">閱讀更多 →</span>
+            <div class="journal-card-content">
+              <p class="news-card-date">2026年12月13日（日）14:00–15:00</p>
+              <h3>越想睡，為什麼越睡不著？｜12/13 睡眠公益講座</h3>
+              <p class="news-card-excerpt">躺上床，思緒卻停不下來？漸明邀請<strong> 楊欣諭 臨床心理師</strong>，陪你認識睡眠、調整思緒，慢慢找回比較安心的睡眠。免費參加，限額 20 位。</p>
+              <span class="news-card-more">閱讀更多 →</span>
+            </div>
           </a>
         </div>
       </div>
@@ -111,17 +115,20 @@
           3. 填寫新檔案的 <title>、meta description，
              以及 Open Graph 四個欄位（og:title、og:description、og:image、og:url）
           4. 回到這裡，在下面的 <div class="card-grid"> 裡新增一張文章卡片
-             （可以複製下方現有卡片的格式），連結到剛剛建立的新檔案
+             （可以複製下方現有卡片的格式，橫式呈現：圖在左、為直式比例，
+             文字包在 <div class="journal-card-content"> 裡），連結到剛剛建立的新檔案
           5. 到 sitemap.xml 新增這個新頁面的網址，並更新 <lastmod>
           （同樣的步驟也完整寫在 CLAUDE.md 裡）
           ============================================================
         -->
         <div class="card-grid">
-          <a class="card entry-card journal-card" href="journal-20261003-opening.html">
+          <a class="card entry-card journal-card card-horizontal" href="journal-20261003-opening.html">
             <img src="assets/journal/opening-08-garden.jpg" alt="窗邊的植栽群：「漸明花園」" class="journal-card-photo" />
-            <p class="journal-card-date">2026年10月3日</p>
-            <h3>從被理解開始，慢慢走向明朗：漸明開幕茶會記</h3>
-            <p class="journal-card-excerpt">漸明心理諮商所開幕茶會，近五十位貴賓蒞臨祝福。一起回顧那天的致詞、茶點與花禮，謝謝每一位蒞臨的朋友。</p>
+            <div class="journal-card-content">
+              <p class="journal-card-date">2026年10月3日</p>
+              <h3>從被理解開始，慢慢走向明朗：漸明開幕茶會記</h3>
+              <p class="journal-card-excerpt">漸明心理諮商所開幕茶會，近五十位貴賓蒞臨祝福。一起回顧那天的致詞、茶點與花禮，謝謝每一位蒞臨的朋友。</p>
+            </div>
           </a>
         </div>
         <p class="back-to-overview"><a href="#top">↑ 回到最上方</a></p>
