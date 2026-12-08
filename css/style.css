@@ -1451,6 +1451,10 @@ p.access-address {
   max-width: 320px;
 }
 
+.journal-figure.journal-figure-small {
+  max-width: 220px;
+}
+
 .journal-figure.journal-figure-wide {
   max-width: 560px;
   margin-top: 0.15rem;
