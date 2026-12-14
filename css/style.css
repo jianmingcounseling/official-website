@@ -1433,6 +1433,14 @@ p.access-address {
 }
 
 /* 漸明觀點、漸明新訊、漸明記事:文章卡片橫式呈現，圖在左（直式比例）、文字在右 */
+/* 單欄列表：一張卡片一列，由上往下排（用於漸明記事） */
+.card-grid.card-list {
+  grid-template-columns: 1fr;
+  max-width: 860px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .card.card-horizontal {
   display: flex;
   align-items: flex-start;
