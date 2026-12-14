@@ -1492,6 +1492,10 @@ p.access-address {
   max-width: 220px;
 }
 
+.journal-figure.journal-figure-compact {
+  max-width: 360px;
+}
+
 .journal-article-body > .journal-figure:first-child {
   margin-top: 0;
 }
