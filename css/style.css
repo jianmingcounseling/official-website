@@ -1462,12 +1462,19 @@ p.access-address {
 }
 
 @media (max-width: 480px) {
+  /* 手機版：圖片置中放大放在上方，文字在下方 */
   .card.card-horizontal {
     flex-direction: column;
+    align-items: center;
   }
 
   .card.card-horizontal .journal-card-photo {
-    width: 140px;
+    flex-basis: auto;
+    width: 180px;
+  }
+
+  .card.card-horizontal .journal-card-content {
+    width: 100%;
   }
 }
 
