@@ -1433,7 +1433,7 @@ p.access-address {
 }
 
 /* 漸明觀點、漸明新訊、漸明記事:文章卡片橫式呈現，圖在左（直式比例）、文字在右 */
-/* 單欄列表：一張卡片一列，由上往下排（用於漸明記事） */
+/* 單欄列表：一張卡片一列，由上往下排（用於漸明新訊、漸明記事） */
 .card-grid.card-list {
   grid-template-columns: 1fr;
   max-width: 860px;
@@ -1462,12 +1462,19 @@ p.access-address {
 }
 
 @media (max-width: 480px) {
+  /* 手機版：圖片置中放大放在上方，文字在下方 */
   .card.card-horizontal {
     flex-direction: column;
+    align-items: center;
   }
 
   .card.card-horizontal .journal-card-photo {
-    width: 140px;
+    flex-basis: auto;
+    width: 180px;
+  }
+
+  .card.card-horizontal .journal-card-content {
+    width: 100%;
   }
 }
 
